@@ -1,0 +1,207 @@
+/* 🌟 Estilo General */
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #eef7f5;
+  color: #2c3e50;
+}
+
+/* 🏢 Encabezado */
+header {
+  background: linear-gradient(135deg, #0077b6, #00b4d8);
+  color: white;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 25px;
+  font-weight: 500;
+  transition: color 0.3s, transform 0.2s;
+}
+
+nav a:hover {
+  color: #d1faff;
+  transform: translateY(-2px);
+}
+
+/* 📦 Contenido principal */
+main {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* 📑 Tablas */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 25px;
+  border-radius: 12px;
+  overflow: hidden;
+  font-size: 15px;
+  background: #fdfefe;
+}
+
+th, td {
+  padding: 14px 16px;
+  text-align: left;
+  vertical-align: middle;
+  border-bottom: 1px solid #eaeaea;
+}
+
+th {
+  background: #00b4d8;
+  color: white;
+  text-transform: uppercase;
+  font-size: 13px;
+  letter-spacing: 0.6px;
+}
+
+tr:hover {
+  background: #f1fcfa;
+}
+
+td img {
+  max-width: 70px;
+  border-radius: 8px;
+  border: 2px solid #e0f7fa;
+}
+
+/* 🔘 Botones */
+a.agregar {
+  display: inline-block;
+  margin-bottom: 20px;
+  background: linear-gradient(135deg, #06d6a0, #118ab2);
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+a.agregar:hover {
+  background: linear-gradient(135deg, #118ab2, #06d6a0);
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+a.editar {
+  background: #ffd166;
+  color: #212529;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  margin-right: 5px;
+  font-weight: 600;
+}
+
+a.eliminar {
+  background: #ef476f;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+a.editar:hover { background: #fcbf49; }
+a.eliminar:hover { background: #d90429; }
+
+/* ✍ Formularios */
+.form-container {
+  max-width: 650px;
+  margin: 30px auto;
+  background: #f7fdfc;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+form label {
+  font-weight: 600;
+  font-size: 14px;
+  color: #0077b6;
+}
+
+form input,
+form textarea,
+form select,
+form button {
+  padding: 12px;
+  font-size: 14px;
+  border: 1px solid #ccd6dd;
+  border-radius: 8px;
+  outline: none;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+
+form input:focus,
+form textarea:focus,
+form select:focus {
+  border: 1px solid #00b4d8;
+  box-shadow: 0 0 6px rgba(0,180,216,0.25);
+}
+
+form textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+form button {
+  background: linear-gradient(135deg, #00b4d8, #0077b6);
+  color: white;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 8px;
+  padding: 12px;
+  transition: all 0.3s ease;
+}
+
+form button:hover {
+  background: linear-gradient(135deg, #0077b6, #00b4d8);
+  transform: scale(1.03);
+}
+
+/* 🔙 Enlace volver */
+.back-link {
+  display: inline-block;
+  margin-top: 15px;
+  color: #0077b6;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
